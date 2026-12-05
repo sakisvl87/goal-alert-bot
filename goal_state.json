@@ -1,1 +1,38 @@
-{}
+{
+  "204331235": {
+    "home": "Lille",
+    "away": "Auxerre",
+    "home_score": 0,
+    "away_score": 1
+  },
+  "204331204": {
+    "home": "Man Utd",
+    "away": "Coventry",
+    "home_score": 3,
+    "away_score": 0
+  },
+  "204331361": {
+    "home": "Frosinone",
+    "away": "Inter Milan",
+    "home_score": 2,
+    "away_score": 1
+  },
+  "204331213": {
+    "home": "Nottm Forest",
+    "away": "Brighton",
+    "home_score": 0,
+    "away_score": 0
+  },
+  "204331300": {
+    "home": "Eintracht Frankfurt",
+    "away": "Werder Bremen",
+    "home_score": 0,
+    "away_score": 0
+  },
+  "204333941": {
+    "home": "Villarreal",
+    "away": "Real Sociedad",
+    "home_score": 0,
+    "away_score": 0
+  }
+}
